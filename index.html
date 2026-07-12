@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="Adaptacja 90 — lokalna aplikacja PWA do bezpiecznej progresji treningowej, hipertrofii i przygotowania do podciągania.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Adaptacja90">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Adaptacja 90</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-row">
+        <div class="brand">
+          <div class="logo num" aria-hidden="true">A90</div>
+          <div class="brand-text">
+            <h1>Adaptacja 90</h1>
+            <small>hipertrofia · siła · podciąganie</small>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="day-chip num" id="dayChip">D 1/90</span>
+          <button class="pill" id="installBtn" hidden><span class="nav-ic" data-icon="install"></span>Instaluj</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app" class="main" aria-live="polite"></main>
+
+    <nav class="bottom-nav" aria-label="Główna nawigacja">
+      <div class="nav-inner">
+        <button class="nav-btn active" data-nav="dashboard"><span class="nav-ic" data-icon="home"></span>Start</button>
+        <button class="nav-btn" data-nav="today"><span class="nav-ic" data-icon="pulse"></span>Dzisiaj</button>
+        <button class="nav-btn" data-nav="plan"><span class="nav-ic" data-icon="calendar"></span>Plan</button>
+        <button class="nav-btn" data-nav="map"><span class="nav-ic" data-icon="chart"></span>Mapa</button>
+        <button class="nav-btn" data-nav="more"><span class="nav-ic" data-icon="sliders"></span>Więcej</button>
+      </div>
+    </nav>
+  </div>
+
+  <div id="toastWrap" class="toast-wrap" aria-live="polite"></div>
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

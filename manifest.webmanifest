@@ -1,0 +1,22 @@
+{
+  "name": "Adaptacja 90 — siła i hipertrofia",
+  "short_name": "Adaptacja90",
+  "description": "Lokalna aplikacja PWA do bezpiecznej progresji treningowej, monitorowania objawów, hipertrofii i przygotowania do podciągania.",
+  "id": "/adaptacja90/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "background_color": "#0b0c0e",
+  "theme_color": "#0b0c0e",
+  "orientation": "portrait-primary",
+  "lang": "pl",
+  "dir": "ltr",
+  "categories": ["health", "fitness", "productivity"],
+  "icons": [
+    {"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
